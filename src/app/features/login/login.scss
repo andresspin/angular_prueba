@@ -1,0 +1,84 @@
+/* Contenedor principal centrado con el fondo gris suave de la app */
+:host {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f7f9; // El mismo fondo que definimos para el resto
+    font-family: 'Satoshi', sans-serif;
+}
+
+/* Tarjeta del Login */
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #111827;
+    margin-bottom: 8px;
+    letter-spacing: -0.02em;
+}
+
+p {
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+}
+
+/* Estilo del Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    input {
+        width: 100%;
+        padding: 14px 16px;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        font-size: 1rem;
+        font-family: inherit;
+        box-sizing: border-box;
+        transition: all 0.2s ease;
+        background-color: #f9fafb;
+
+        &:focus {
+            outline: 2px solid #111827;
+            background-color: white;
+            border-color: transparent;
+        }
+
+        &::placeholder {
+            color: #94a3b8;
+        }
+    }
+
+    button {
+        margin-top: 8px;
+        padding: 14px;
+        background-color: #111827; // Negro premium
+        color: white;
+        border: none;
+        border-radius: 12px;
+        font-size: 1rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: transform 0.1s ease, background-color 0.2s ease;
+
+        &:hover {
+            background-color: #1f2937;
+        }
+
+        &:active {
+            transform: scale(0.98);
+        }
+    }
+}

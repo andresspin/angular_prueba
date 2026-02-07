@@ -1,1 +1,24 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@1,900,700,500,300,400&display=swap');
+
+:root {
+    --primary: #111827;
+    --primary-hover: #1f2937;
+    --accent: #ef4444;
+    --bg: #f9fafb;
+    --text-main: #111827;
+    --text-muted: #6b7280;
+    --border: #e5e7eb;
+}
+
+body {
+    margin: 0;
+    font-family: 'Satoshi', sans-serif;
+    background-color: var(--bg);
+    color: var(--text-main);
+}
+
+button {
+    font-family: 'Satoshi', sans-serif;
+    transition: all 0.2s ease;
+}
