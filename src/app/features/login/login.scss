@@ -1,22 +1,30 @@
-/* Contenedor principal centrado con el fondo gris suave de la app */
+/* Contenedor principal: Ocupa toda la pantalla y centra el contenido */
 :host {
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-color: #f4f7f9; // El mismo fondo que definimos para el resto
+    width: 100%; // Asegura que ocupe todo el ancho
+    background-color: #f4f7f9;
     font-family: 'Satoshi', sans-serif;
+    padding: 20px; // Espacio de seguridad para que la tarjeta no toque los bordes del celular
+    box-sizing: border-box;
 }
 
-/* Tarjeta del Login */
+/* Tarjeta del Login: Ahora es flexible */
 .login-card {
     background: white;
     padding: 40px;
     border-radius: 24px;
     box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+
+    /* 🔹 CLAVE RESPONSIVE */
     width: 100%;
     max-width: 400px;
+    /* No crece más de esto en PC */
+    box-sizing: border-box;
     text-align: center;
+    transition: all 0.3s ease;
 }
 
 h2 {
@@ -33,7 +41,6 @@ p {
     margin-bottom: 32px;
 }
 
-/* Estilo del Formulario */
 form {
     display: flex;
     flex-direction: column;
@@ -64,7 +71,7 @@ form {
     button {
         margin-top: 8px;
         padding: 14px;
-        background-color: #111827; // Negro premium
+        background-color: #111827;
         color: white;
         border: none;
         border-radius: 12px;
@@ -80,5 +87,17 @@ form {
         &:active {
             transform: scale(0.98);
         }
+    }
+}
+
+/* 📱 AJUSTES PARA PANTALLAS MUY PEQUEÑAS (Móviles) */
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 20px; // Reducimos el padding interno para ganar espacio
+        border-radius: 20px;
+    }
+
+    h2 {
+        font-size: 1.5rem; // Título un poco más pequeño
     }
 }
